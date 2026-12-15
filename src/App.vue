@@ -11,7 +11,7 @@ function calculate() {
 </script>
 
 <template>
-  <h1>โปรแกรมคำนวณ BMI v1.0</h1>
+  <h1>โปรแกรมคำนวณ BMI v1.0.</h1>
   กรุณาป้อนน้ำหนัก :
   <input type="text" v-model="weight"> <br>
   กรุณาป้อนส่วนสูง :

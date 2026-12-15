@@ -3,7 +3,7 @@ import { ref } from 'vue'
 const weight = ref('')
 const height = ref('')
 const bmi = ref('')
-  
+
 function calculate() {
   bmi.value = weight.value / ((height.value / 100) * (height.value / 100))
   console.log(bmi.value)
@@ -11,7 +11,7 @@ function calculate() {
 </script>
 
 <template>
-  <h1>โปรแกรมคำนวณ BMI v1.0.1.0</h1>
+  <h1>โปรแกรมคำนวณ BMI v1.0.1.0555</h1>
   กรุณาป้อนน้ำหนัก :
   <input type="text" v-model="weight"> <br>
   กรุณาป้อนส่วนสูง :
